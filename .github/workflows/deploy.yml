@@ -128,7 +128,7 @@ jobs:
           echo "TF_STATE_BUCKET=$BUCKET" >> $GITHUB_ENV
 
       - name: Setup Terraform
-        uses: hashicorp/setup-terraform@v3
+        uses: hashicorp/setup-terraform@v4
 
       - name: Parse APP_ENV into Terraform vars
         run: |
